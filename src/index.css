@@ -40,4 +40,27 @@
   .animation-delay-4000 {
     animation-delay: 4s;
   }
+
+  .bg-lobby-gradient {
+    background-image: radial-gradient(circle at 12% 20%, rgba(236, 72, 153, 0.16), transparent 18%),
+      radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.16), transparent 20%),
+      linear-gradient(180deg, #020209 0%, #09101f 55%, #08111f 100%);
+  }
+
+  .bg-movie-gradient {
+    background-image: radial-gradient(circle at 14% 18%, rgba(236, 72, 153, 0.18), transparent 18%),
+      radial-gradient(circle at 82% 14%, rgba(59, 130, 246, 0.16), transparent 20%),
+      radial-gradient(circle at 60% 86%, rgba(168, 85, 247, 0.12), transparent 16%),
+      linear-gradient(180deg, #02030f 0%, #090d1b 45%, #04050d 100%);
+  }
+
+  .card-fade {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(16px);
+  }
+
+  .movie-card-glow:hover {
+    box-shadow: 0 24px 64px rgba(255, 56, 122, 0.15);
+  }
 }

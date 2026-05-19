@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://keneiji1891-commits.github.io/my-website/",
+  "homepage": "https://keneiji1891-commits.github.io/AppMovie/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
