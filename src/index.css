@@ -1,3 +1,43 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer utilities {
+  .bg-login-gradient {
+    background-image: radial-gradient(circle at 15% 20%, rgba(236, 72, 153, 0.22), transparent 23%),
+      radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.18), transparent 22%),
+      radial-gradient(circle at 60% 85%, rgba(168, 85, 247, 0.16), transparent 18%),
+      linear-gradient(180deg, #040406 0%, #0f172a 100%);
+  }
+
+  .glass-card {
+    background: rgba(15, 23, 42, 0.68);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(18px);
+  }
+
+  .text-neon {
+    text-shadow: 0 0 18px rgba(236, 72, 153, 0.45);
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-14px);
+    }
+  }
+
+  .animate-float-slow {
+    animation: float 10s ease-in-out infinite;
+  }
+
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}

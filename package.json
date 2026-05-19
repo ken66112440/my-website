@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://localhost",
+  "homepage": "https://keneiji1891-commits.github.io/my-website/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
